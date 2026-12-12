@@ -2737,15 +2737,19 @@ def check_requirements(ini_pdv: ProjectDevVars):
     cae.vpo(f"    ! ignoring imports: {ignoring_imports}")
     missing_reqs, uninstalled_packages, ignored_imports = missing_requirements(
         project_path, import_deps, venv_packages, project_reqs, ignoring_imports)
-    cae.chk(63, not missing_reqs, f"used/imported packages are missing in requirements.txt: {missing_reqs}")
-    cae.chk(63, not uninstalled_packages, f"used/imported packages are missing in pip VENV: {uninstalled_packages}")
+    cae.chk(63, not missing_reqs,
+            f"{len(missing_reqs)} imported packages not in requirements/IGNORE_MISSING_IMPORTS: {sorted(missing_reqs)}")
+    cae.chk(63, not uninstalled_packages,
+            f"{len(uninstalled_packages)} used/imported packages are missing in VENV: {sorted(uninstalled_packages)}")
     if ignored_imports and debug_or_verbose(cae):
         cae.po(f"    . ignored not required imports: {ignored_imports}")
 
     missed_imports, ignored_reqs = missing_imports(cae, import_deps, project_reqs, ini_pdv.pdv_val('IGNORE_EXTRA_REQS'))
-    cae.chk(63, not missed_imports, f"required projects/packages are not imported: {missed_imports}")
+    cae.chk(63, not missed_imports,
+            f"{len(missed_imports)} required packages are not imported/in IGNORE_EXTRA_REQS: {sorted(missed_imports)}")
     if ignored_reqs and debug_or_verbose(cae):
         cae.po(f"    . ignored not imported requirements: {ignored_reqs}")
+
     cae.po(f"  === run code-check of required, imported and installed PyPI projects for {ini_pdv['project_title']}")
 
 
