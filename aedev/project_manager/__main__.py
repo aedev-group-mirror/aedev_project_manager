@@ -2386,7 +2386,7 @@ class PythonanywhereCom(RemoteHost):        # pragma: no cover
                                        skip_file_path=skip_func)
             cae.vpo(f"  --- {len(changed)} changed project files found in {branch_or_tag}: {ppp(sorted(changed))}")
             to_deploy &= changed
-            to_delete = set(paths_match(changed, path_masks)) - deployable
+            to_delete = {_f for _f in set(paths_match(changed, path_masks)) - deployable if os_path_isfile(_f)}
 
         for pkg_file_path in sorted(to_deploy):
             src_path = os_path_join(project_path, pkg_file_path)

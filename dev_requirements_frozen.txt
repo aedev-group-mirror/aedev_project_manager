@@ -1,4 +1,4 @@
-aedev_project_tpls==0.4.109
+aedev_project_tpls==0.4.110
 aedev_aedev==0.3.36
 ## The following requirements were added by pip freeze:
 ae_app_log==0.4.4
@@ -16,16 +16,16 @@ ae_pythonanywhere==0.4.11
 ae_shell==0.4.20
 ae_system==0.4.21
 ae_updater==0.4.21
-aedev_app_tpls==0.4.23
+aedev_app_tpls==0.4.24
 aedev_base==0.3.15
 aedev_commands==0.3.21
-aedev_namespace_root_tpls==0.4.35
-aedev_project_vars==0.3.28
+aedev_namespace_root_tpls==0.4.36
+aedev_project_vars==0.3.30
 alabaster==1.0.0
 anybadge==1.18.0
 argcomplete==3.9.1
 ast_serialize==0.13.0
-astroid==4.3.4
+astroid==4.4.1
 babel==2.19.0
 certifi==2026.11.20
 cffi==2.1.1
@@ -36,11 +36,11 @@ coverage-badge==1.1.2
 cryptography==51.0.1
 dill==0.4.1
 docutils==0.22.4
-filelock==4.5.1
+filelock==4.6.1
 flake8==7.5.0
 google-api-core==2.46.1
 google-api-python-client==2.204.1
-google-auth==2.63.5
+google-auth==2.63.7
 google-auth-httplib2==0.4.4
 google-auth-oauthlib==1.5.0
 googleapis-common-protos==1.76.0
@@ -48,7 +48,7 @@ httplib2==0.32.1
 idna==3.22
 imagesize==2.0.1
 iniconfig==2.3.0
-isort==8.0.1
+isort==9.0.2
 Jinja2==3.1.6
 librt==0.16.0
 MarkupSafe==3.0.4
@@ -61,8 +61,8 @@ oracledb==26.2.0
 packaging==26.4
 pathspec==1.1.1
 pillow==13.0.0
-pipx==1.21.1
-platformdirs==4.14.10
+pipx==1.21.5
+platformdirs==4.15.1
 pluggy==1.6.0
 proto-plus==1.29.0
 protobuf==7.37.0
@@ -76,7 +76,7 @@ PyGithub==2.11.0
 Pygments==2.21.0
 pyjnius==1.9.0
 PyJWT==2.15.1
-pylint==4.1.5
+pylint==4.2.0
 PyNaCl==1.6.2
 pyparsing==3.3.3
 pytest==9.2.0
@@ -89,8 +89,8 @@ roman-numerals==4.1.0
 setuptools==84.2.1
 snowballstemmer==3.2.1
 Sphinx==9.1.1
-sphinx-autodoc-typehints==3.17.10
-sphinx-paramlinks==0.6.0
+sphinx-autodoc-typehints==3.17.13
+sphinx-paramlinks==0.6.1
 sphinx_rtd_theme==3.1.0
 sphinxcontrib-applehelp==2.0.0
 sphinxcontrib-devhelp==2.0.0
@@ -99,12 +99,12 @@ sphinxcontrib-jquery==4.1
 sphinxcontrib-jsmath==2.0.0
 sphinxcontrib-qthelp==2.0.0
 sphinxcontrib-serializinghtml==2.0.0
-tomlkit==0.15.0
+tomlkit==0.15.3
 types-Pillow==10.2.0.20240822
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261204
 typing==3.7.4.3
 typing_extensions==4.16.0
 uritemplate==4.2.0
-urllib3==2.8.0
+urllib3==2.8.1
 userpath==1.9.2
